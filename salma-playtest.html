@@ -559,66 +559,67 @@
           <h2 class="s-title">几分钟从 12 对 AI 推演中筛出 3 场必测局，再带着对照假设进真人试玩</h2>
         </div>
         <div class="viz-stage">
-          <svg viewBox="0 0 1144 374" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="24局同种子成对推演首出局时间斜率图与真人试玩交接卡">
+          <svg viewBox="0 0 1144 374" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="整局40至60分钟战役中首位诸侯出局时刻对照图与真人试玩交接卡">
   <!-- Left Plot Frame -->
   <rect x="14" y="16" width="714" height="342" rx="8" fill="#0d0d10" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
-  <text x="34" y="42" fill="#ffffff" font-size="13.5" font-weight="650">12 对同种子战役 · 改版前后首次出局时间对照（秒）</text>
-  <text x="34" y="60" fill="#84848c" font-size="11">同种子排除随机波动，3 条水平参考线验证 240s / 300s / 360s 窗口下高危名单是否稳定</text>
+  <text x="34" y="41" fill="#ffffff" font-size="13.5" font-weight="650">整局 40–60 分钟内，“第 1 位玩家出局”发生在开局第几分钟？</text>
+  <text x="34" y="59" fill="#8e8e96" font-size="10.8">整局仍打满近一小时，此处只盯开局是否有人过早暴毙；4 / 5 / 6 分钟三条线用于校验名单稳定</text>
 
-  <!-- Plot Area: xLeft=144, xRight=568, yTop=84 (900s), yBot=324 (0s) => scale = 240px / 900s -->
-  <!-- 3-Window Risk Band (0s..360s => y=228..324) -->
-  <rect x="144" y="228" width="424" height="96" fill="rgba(248,113,113,0.06)"/>
-  <line x1="144" y1="228" x2="568" y2="228" stroke="rgba(251,191,36,0.34)" stroke-dasharray="4 3"/>
-  <line x1="144" y1="244" x2="568" y2="244" stroke="rgba(251,191,36,0.48)" stroke-dasharray="4 3"/>
-  <line x1="144" y1="260" x2="568" y2="260" stroke="rgba(248,113,113,0.48)" stroke-dasharray="4 3"/>
-  <text x="152" y="224" text-anchor="start" fill="#b4a070" font-size="9.8" font-family="Consolas, monospace">360s 窗口</text>
-  <text x="152" y="240" text-anchor="start" fill="#fbbf24" font-size="9.8" font-family="Consolas, monospace">300s 主窗口</text>
-  <text x="152" y="256" text-anchor="start" fill="#fca5a5" font-size="9.8" font-family="Consolas, monospace">240s 严窗口</text>
+  <!-- Plot Area: xLeft=144, xRight=540, yTop=84 (15m=900s), yBot=314 (0m) => scale = 230px / 15m -->
+  <!-- Early-Elimination Danger Zone (0m..6m => y=222..314) -->
+  <rect x="144" y="222" width="396" height="92" fill="rgba(248,113,113,0.065)"/>
+  <line x1="144" y1="222" x2="540" y2="222" stroke="rgba(251,191,36,0.34)" stroke-dasharray="4 3"/>
+  <line x1="144" y1="237" x2="540" y2="237" stroke="rgba(251,191,36,0.52)" stroke-dasharray="4 3"/>
+  <line x1="144" y1="253" x2="540" y2="253" stroke="rgba(248,113,113,0.52)" stroke-dasharray="4 3"/>
+  <text x="355" y="218" text-anchor="middle" fill="#b4a070" font-size="9.6" font-family="Microsoft YaHei, sans-serif">6 分钟窗口（360s）</text>
+  <text x="355" y="233" text-anchor="middle" fill="#fbbf24" font-size="9.6" font-family="Microsoft YaHei, sans-serif">5 分钟早退警戒线（300s）</text>
+  <text x="355" y="249" text-anchor="middle" fill="#fca5a5" font-size="9.6" font-family="Microsoft YaHei, sans-serif">4 分钟严警戒（240s）</text>
 
   <!-- Vertical Axes -->
-  <line x1="144" y1="84" x2="144" y2="324" stroke="rgba(255,255,255,0.28)" stroke-width="1.2"/>
-  <line x1="568" y1="84" x2="568" y2="324" stroke="rgba(255,255,255,0.28)" stroke-width="1.2"/>
-  <text x="144" y="344" text-anchor="middle" fill="#a4a4ac" font-size="11.5">改版前（12 局）</text>
-  <text x="568" y="344" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="600">改版后（12 局）</text>
+  <line x1="144" y1="84" x2="144" y2="314" stroke="rgba(255,255,255,0.28)" stroke-width="1.2"/>
+  <line x1="540" y1="84" x2="540" y2="314" stroke="rgba(255,255,255,0.28)" stroke-width="1.2"/>
+  <text x="144" y="333" text-anchor="middle" fill="#a4a4ac" font-size="11.2">改版前（12 局）</text>
+  <text x="540" y="333" text-anchor="middle" fill="#ffffff" font-size="11.2" font-weight="600">改版后（12 局）</text>
+  <text x="342" y="349" text-anchor="middle" fill="#6f6f78" font-size="10.2">纵轴 = 整局首个出局时刻（越低代表开局越快有人暴毙，而非整局结束时间）</text>
 
-  <!-- Y Axis Ticks -->
-  <text x="134" y="88" text-anchor="end" fill="#6e6e76" font-size="10" font-family="Consolas, monospace">900s</text>
-  <text x="134" y="168" text-anchor="end" fill="#6e6e76" font-size="10" font-family="Consolas, monospace">600s</text>
-  <text x="134" y="248" text-anchor="end" fill="#6e6e76" font-size="10" font-family="Consolas, monospace">300s</text>
-  <text x="134" y="324" text-anchor="end" fill="#6e6e76" font-size="10" font-family="Consolas, monospace">0s</text>
+  <!-- Y Axis Ticks (Minutes) -->
+  <text x="134" y="88" text-anchor="end" fill="#6e6e76" font-size="10" font-family="Microsoft YaHei, sans-serif">15 分钟</text>
+  <text x="134" y="165" text-anchor="end" fill="#6e6e76" font-size="10" font-family="Microsoft YaHei, sans-serif">10 分钟</text>
+  <text x="134" y="241" text-anchor="end" fill="#6e6e76" font-size="10" font-family="Microsoft YaHei, sans-serif">5 分钟</text>
+  <text x="134" y="314" text-anchor="end" fill="#6e6e76" font-size="10" font-family="Microsoft YaHei, sans-serif">0 分钟</text>
 
-  <!-- 9 Background Normal Pairs (stay safely above 360s) -->
-  <line x1="144" y1="112" x2="568" y2="118" stroke="rgba(255,255,255,0.12)" stroke-width="1.1"/>
-  <line x1="144" y1="126" x2="568" y2="122" stroke="rgba(255,255,255,0.12)" stroke-width="1.1"/>
-  <line x1="144" y1="138" x2="568" y2="148" stroke="rgba(255,255,255,0.12)" stroke-width="1.1"/>
-  <line x1="144" y1="154" x2="568" y2="142" stroke="rgba(255,255,255,0.12)" stroke-width="1.1"/>
-  <line x1="144" y1="168" x2="568" y2="174" stroke="rgba(255,255,255,0.12)" stroke-width="1.1"/>
-  <line x1="144" y1="184" x2="568" y2="166" stroke="rgba(255,255,255,0.12)" stroke-width="1.1"/>
-  <line x1="144" y1="196" x2="568" y2="192" stroke="rgba(255,255,255,0.12)" stroke-width="1.1"/>
-  <line x1="144" y1="208" x2="568" y2="212" stroke="rgba(255,255,255,0.12)" stroke-width="1.1"/>
-  <line x1="144" y1="176" x2="568" y2="202" stroke="rgba(255,255,255,0.12)" stroke-width="1.1"/>
-  <text x="386" y="102" text-anchor="middle" fill="#6f6f78" font-size="10.5">其余 9 对常规局均留在安全区（无需优先占用真人试玩）</text>
+  <!-- 9 Background Normal Pairs (stay safely above 6 min) -->
+  <line x1="144" y1="111" x2="540" y2="117" stroke="rgba(255,255,255,0.12)" stroke-width="1.1"/>
+  <line x1="144" y1="124" x2="540" y2="120" stroke="rgba(255,255,255,0.12)" stroke-width="1.1"/>
+  <line x1="144" y1="136" x2="540" y2="146" stroke="rgba(255,255,255,0.12)" stroke-width="1.1"/>
+  <line x1="144" y1="151" x2="540" y2="140" stroke="rgba(255,255,255,0.12)" stroke-width="1.1"/>
+  <line x1="144" y1="164" x2="540" y2="170" stroke="rgba(255,255,255,0.12)" stroke-width="1.1"/>
+  <line x1="144" y1="180" x2="540" y2="162" stroke="rgba(255,255,255,0.12)" stroke-width="1.1"/>
+  <line x1="144" y1="191" x2="540" y2="188" stroke="rgba(255,255,255,0.12)" stroke-width="1.1"/>
+  <line x1="144" y1="203" x2="540" y2="207" stroke="rgba(255,255,255,0.12)" stroke-width="1.1"/>
+  <line x1="144" y1="173" x2="540" y2="198" stroke="rgba(255,255,255,0.12)" stroke-width="1.1"/>
+  <text x="368" y="102" text-anchor="middle" fill="#74747e" font-size="10.4">其余 9 对局开局平稳，均未落入早退区</text>
 
-  <!-- Highlight 1: #31109 (840s -> 210s => y=100 -> y=268) -->
-  <line x1="144" y1="100" x2="568" y2="268" stroke="#f87171" stroke-width="2.8"/>
-  <circle cx="144" cy="100" r="4.5" fill="#f87171"/>
-  <circle cx="568" cy="268" r="5" fill="#f87171"/>
-  <text x="134" y="104" text-anchor="end" fill="#fca5a5" font-size="10.8" font-family="Consolas, monospace">840s</text>
-  <text x="578" y="282" fill="#fca5a5" font-size="11.2" font-weight="650">#31109 新增异常 (210s)</text>
+  <!-- Highlight 1: #31109 (14.0m / 840s -> 3.5m / 210s => y=99 -> y=260) -->
+  <line x1="144" y1="99" x2="540" y2="260" stroke="#f87171" stroke-width="2.8"/>
+  <circle cx="144" cy="99" r="4.5" fill="#f87171"/>
+  <circle cx="540" cy="260" r="5" fill="#f87171"/>
+  <text x="134" y="103" text-anchor="end" fill="#fca5a5" font-size="10.5" font-weight="600">14.0 分</text>
+  <text x="550" y="274" fill="#fca5a5" font-size="11" font-weight="650">#31109 新增暴毙 (3.5分/210s)</text>
 
-  <!-- Highlight 2: #31068 (230s -> 240s => y=263 -> y=260) -->
-  <line x1="144" y1="263" x2="568" y2="260" stroke="#fbbf24" stroke-width="2.4" stroke-dasharray="6 3"/>
-  <circle cx="144" cy="263" r="4.5" fill="#fbbf24"/>
-  <circle cx="568" cy="260" r="4.5" fill="#fbbf24"/>
-  <text x="134" y="266" text-anchor="end" fill="#fbbf24" font-size="10.8" font-family="Consolas, monospace">230s</text>
-  <text x="578" y="261" fill="#fbbf24" font-size="11.2" font-weight="600">#31068 持续障碍 (240s)</text>
+  <!-- Highlight 2: #31068 (3.8m / 230s -> 4.0m / 240s => y=255 -> y=253) -->
+  <line x1="144" y1="255" x2="540" y2="253" stroke="#fbbf24" stroke-width="2.4" stroke-dasharray="6 3"/>
+  <circle cx="144" cy="255" r="4.5" fill="#fbbf24"/>
+  <circle cx="540" cy="253" r="4.5" fill="#fbbf24"/>
+  <text x="134" y="259" text-anchor="end" fill="#fbbf24" font-size="10.5">3.8 分</text>
+  <text x="550" y="252" fill="#fbbf24" font-size="11" font-weight="600">#31068 持续早退 (4.0分/240s)</text>
 
-  <!-- Highlight 3: #31430 (170s -> 670s => y=279 -> y=145) -->
-  <line x1="144" y1="279" x2="568" y2="145" stroke="#e4e4e7" stroke-width="2.4"/>
-  <circle cx="144" cy="279" r="4.5" fill="#e4e4e7"/>
-  <circle cx="568" cy="145" r="4.5" fill="#e4e4e7"/>
-  <text x="134" y="283" text-anchor="end" fill="#d4d4d8" font-size="10.8" font-family="Consolas, monospace">170s</text>
-  <text x="576" y="149" fill="#e4e4e7" font-size="11.2" font-weight="600">#31430 移出改善 (670s)</text>
+  <!-- Highlight 3: #31430 (2.8m / 170s -> 11.2m / 670s => y=271 -> y=143) -->
+  <line x1="144" y1="271" x2="540" y2="143" stroke="#e4e4e7" stroke-width="2.4"/>
+  <circle cx="144" cy="271" r="4.5" fill="#e4e4e7"/>
+  <circle cx="540" cy="143" r="4.5" fill="#e4e4e7"/>
+  <text x="134" y="275" text-anchor="end" fill="#d4d4d8" font-size="10.5">2.8 分</text>
+  <text x="550" y="147" fill="#e4e4e7" font-size="11" font-weight="600">#31430 明显改善 (11.2分/670s)</text>
 
   <!-- Right Panel: Human Playtest Handoff Script -->
   <rect x="752" y="16" width="378" height="342" rx="8" fill="#111115" stroke="rgba(255,255,255,0.22)" stroke-width="1.2"/>
@@ -627,8 +628,8 @@
   <line x1="774" y1="76" x2="1108" y2="76" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
 
   <text x="774" y="102" fill="#fca5a5" font-size="11.5" font-weight="600">① 锁定复现条件</text>
-  <text x="774" y="122" fill="#d4d4d8" font-size="11.6">种子 #31109 · 8 人混战 · 重点盯防第 3 分钟前后</text>
-  <text x="774" y="140" fill="#9a9aa2" font-size="11">首出局较上版提前 630 秒，领地易手 105 → 125 次</text>
+  <text x="774" y="122" fill="#d4d4d8" font-size="11.6">种子 #31109 · 8 人混战 · 重点盯防开局第 3–4 分钟</text>
+  <text x="774" y="140" fill="#9a9aa2" font-size="11">首位淘汰从 14 分钟提前到 3.5 分钟，易手 105 → 125 次</text>
 
   <line x1="774" y1="158" x2="1108" y2="158" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
 
