@@ -559,89 +559,114 @@
           <h2 class="s-title">几分钟从 12 对 AI 推演中筛出 3 场必测局，再带着对照假设进真人试玩</h2>
         </div>
         <div class="viz-stage">
-          <svg viewBox="0 0 1144 374" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="整局40至60分钟战役中首位诸侯出局时刻对照图与真人试玩交接卡">
+          <svg viewBox="0 0 1144 374" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="12对真实UE战役日志全量0至55分钟首位出局对照图">
   <!-- Left Plot Frame -->
-  <rect x="14" y="16" width="714" height="342" rx="8" fill="#0d0d10" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
-  <text x="34" y="41" fill="#ffffff" font-size="13.5" font-weight="650">整局 40–60 分钟内，“第 1 位玩家出局”发生在开局第几分钟？</text>
-  <text x="34" y="59" fill="#8e8e96" font-size="10.8">整局仍打满近一小时，此处只盯开局是否有人过早暴毙；4 / 5 / 6 分钟三条线用于校验名单稳定</text>
+  <rect x="14" y="14" width="714" height="346" rx="8" fill="#0d0d10" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+  <text x="32" y="38" fill="#ffffff" font-size="13.5" font-weight="650">全部 12 对真实 UE 日志：常规局可打满 45–55 分钟，异常集中在高密 7–8 人开局</text>
+  <text x="32" y="56" fill="#8e8e96" font-size="10.6">每条线均取自真实日志（prior.log vs current.log）；3–6 人局大多全员存活或 20+ 分钟后才首出局</text>
 
-  <!-- Plot Area: xLeft=144, xRight=540, yTop=84 (15m=900s), yBot=314 (0m) => scale = 230px / 15m -->
-  <!-- Early-Elimination Danger Zone (0m..6m => y=222..314) -->
-  <rect x="144" y="222" width="396" height="92" fill="rgba(248,113,113,0.065)"/>
-  <line x1="144" y1="222" x2="540" y2="222" stroke="rgba(251,191,36,0.34)" stroke-dasharray="4 3"/>
-  <line x1="144" y1="237" x2="540" y2="237" stroke="rgba(251,191,36,0.52)" stroke-dasharray="4 3"/>
-  <line x1="144" y1="253" x2="540" y2="253" stroke="rgba(248,113,113,0.52)" stroke-dasharray="4 3"/>
-  <text x="372" y="218" text-anchor="middle" fill="#b4a070" font-size="9.5" font-family="Microsoft YaHei, sans-serif">6 分钟 (360s)</text>
-  <text x="372" y="233" text-anchor="middle" fill="#fbbf24" font-size="9.5" font-family="Microsoft YaHei, sans-serif">5 分钟警戒 (300s)</text>
-  <text x="372" y="249" text-anchor="middle" fill="#fca5a5" font-size="9.5" font-family="Microsoft YaHei, sans-serif">4 分钟严警戒 (240s)</text>
+  <!-- Top Band: Survived Full Match (45-55 min, firstOut = -1) -->
+  <rect x="142" y="76" width="378" height="30" fill="rgba(134,239,172,0.06)"/>
+  <line x1="142" y1="106" x2="520" y2="106" stroke="rgba(134,239,172,0.22)" stroke-dasharray="3 3"/>
+  <text x="331" y="88" text-anchor="middle" fill="#86efac" font-size="10">全员存活至 45–55 分钟终局（无人提前出局）</text>
+
+  <!-- Bottom Danger Band: 0-6 min (spacing <= 259 high-density spawns) -->
+  <rect x="142" y="284.4" width="378" height="25.6" fill="rgba(248,113,113,0.08)"/>
+  <line x1="142" y1="284.4" x2="520" y2="284.4" stroke="rgba(251,191,36,0.38)" stroke-dasharray="4 3"/>
+  <line x1="142" y1="288.7" x2="520" y2="288.7" stroke="rgba(251,191,36,0.55)" stroke-dasharray="4 3"/>
+  <line x1="142" y1="292.9" x2="520" y2="292.9" stroke="rgba(248,113,113,0.55)" stroke-dasharray="4 3"/>
+
+  <!-- Horizontal Reference Guides -->
+  <line x1="142" y1="118" x2="520" y2="118" stroke="rgba(255,255,255,0.06)"/>
+  <line x1="142" y1="182" x2="520" y2="182" stroke="rgba(255,255,255,0.06)"/>
+  <line x1="142" y1="246" x2="520" y2="246" stroke="rgba(255,255,255,0.06)"/>
 
   <!-- Vertical Axes -->
-  <line x1="144" y1="84" x2="144" y2="314" stroke="rgba(255,255,255,0.28)" stroke-width="1.2"/>
-  <line x1="540" y1="84" x2="540" y2="314" stroke="rgba(255,255,255,0.28)" stroke-width="1.2"/>
-  <text x="144" y="333" text-anchor="middle" fill="#a4a4ac" font-size="11.2">改版前（12 局）</text>
-  <text x="540" y="333" text-anchor="middle" fill="#ffffff" font-size="11.2" font-weight="600">改版后（12 局）</text>
-  <text x="342" y="349" text-anchor="middle" fill="#6f6f78" font-size="10.2">纵轴 = 整局首个出局时刻（越低代表开局越快有人暴毙，而非整局结束时间）</text>
+  <line x1="142" y1="76" x2="142" y2="310" stroke="rgba(255,255,255,0.28)" stroke-width="1.2"/>
+  <line x1="520" y1="76" x2="520" y2="310" stroke="rgba(255,255,255,0.28)" stroke-width="1.2"/>
+  <text x="142" y="330" text-anchor="middle" fill="#a4a4ac" font-size="11.2">改版前（12 局实测）</text>
+  <text x="520" y="330" text-anchor="middle" fill="#ffffff" font-size="11.2" font-weight="600">改版后（12 局实测）</text>
+  <text x="331" y="348" text-anchor="middle" fill="#6f6f78" font-size="10">纵轴 = 整局首个出局时刻（非整局时长）；底部红区为 4 / 5 / 6 分钟早退警戒带</text>
 
-  <!-- Y Axis Ticks (Minutes) -->
-  <text x="134" y="88" text-anchor="end" fill="#6e6e76" font-size="10" font-family="Microsoft YaHei, sans-serif">15 分钟</text>
-  <text x="134" y="165" text-anchor="end" fill="#6e6e76" font-size="10" font-family="Microsoft YaHei, sans-serif">10 分钟</text>
-  <text x="134" y="241" text-anchor="end" fill="#6e6e76" font-size="10" font-family="Microsoft YaHei, sans-serif">5 分钟</text>
-  <text x="134" y="314" text-anchor="end" fill="#6e6e76" font-size="10" font-family="Microsoft YaHei, sans-serif">0 分钟</text>
+  <!-- Y Axis Labels -->
+  <text x="132" y="95" text-anchor="end" fill="#86efac" font-size="9.8">全程无人出局</text>
+  <text x="132" y="121" text-anchor="end" fill="#6e6e76" font-size="9.8">45 分钟</text>
+  <text x="132" y="185" text-anchor="end" fill="#6e6e76" font-size="9.8">30 分钟</text>
+  <text x="132" y="249" text-anchor="end" fill="#6e6e76" font-size="9.8">15 分钟</text>
+  <text x="132" y="291.7" text-anchor="end" fill="#fbbf24" font-size="9.8">5 分警戒</text>
+  <text x="132" y="313" text-anchor="end" fill="#6e6e76" font-size="9.8">0 分钟</text>
 
-  <!-- 9 Background Normal Pairs (stay safely above 6 min) -->
-  <line x1="144" y1="111" x2="540" y2="117" stroke="rgba(255,255,255,0.12)" stroke-width="1.1"/>
-  <line x1="144" y1="124" x2="540" y2="120" stroke="rgba(255,255,255,0.12)" stroke-width="1.1"/>
-  <line x1="144" y1="136" x2="540" y2="146" stroke="rgba(255,255,255,0.12)" stroke-width="1.1"/>
-  <line x1="144" y1="151" x2="540" y2="140" stroke="rgba(255,255,255,0.12)" stroke-width="1.1"/>
-  <line x1="144" y1="164" x2="540" y2="170" stroke="rgba(255,255,255,0.12)" stroke-width="1.1"/>
-  <line x1="144" y1="180" x2="540" y2="162" stroke="rgba(255,255,255,0.12)" stroke-width="1.1"/>
-  <line x1="144" y1="191" x2="540" y2="188" stroke="rgba(255,255,255,0.12)" stroke-width="1.1"/>
-  <line x1="144" y1="203" x2="540" y2="207" stroke="rgba(255,255,255,0.12)" stroke-width="1.1"/>
-  <line x1="144" y1="173" x2="540" y2="198" stroke="rgba(255,255,255,0.12)" stroke-width="1.1"/>
-  <text x="368" y="102" text-anchor="middle" fill="#74747e" font-size="10.4">其余 9 对局开局平稳，均未落入早退区</text>
+  <!-- 9 Real Background Pairs plotted from actual logs -->
+  <line x1="142" y1="92" x2="520" y2="276.6" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
+  <circle cx="142" cy="92" r="2.2" fill="rgba(255,255,255,0.28)"/>
+  <circle cx="520" cy="276.6" r="2.2" fill="rgba(255,255,255,0.28)"/>
+  <line x1="142" y1="125.8" x2="520" y2="92" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
+  <circle cx="142" cy="125.8" r="2.2" fill="rgba(255,255,255,0.28)"/>
+  <circle cx="520" cy="92" r="2.2" fill="rgba(255,255,255,0.28)"/>
+  <line x1="142" y1="146.4" x2="520" y2="188.4" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
+  <circle cx="142" cy="146.4" r="2.2" fill="rgba(255,255,255,0.28)"/>
+  <circle cx="520" cy="188.4" r="2.2" fill="rgba(255,255,255,0.28)"/>
+  <line x1="142" y1="284.4" x2="520" y2="260.9" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
+  <circle cx="142" cy="284.4" r="2.2" fill="rgba(255,255,255,0.28)"/>
+  <circle cx="520" cy="260.9" r="2.2" fill="rgba(255,255,255,0.28)"/>
+  <line x1="142" y1="92" x2="520" y2="92" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
+  <circle cx="142" cy="92" r="2.2" fill="rgba(255,255,255,0.28)"/>
+  <circle cx="520" cy="92" r="2.2" fill="rgba(255,255,255,0.28)"/>
+  <line x1="142" y1="257.4" x2="520" y2="92" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
+  <circle cx="142" cy="257.4" r="2.2" fill="rgba(255,255,255,0.28)"/>
+  <circle cx="520" cy="92" r="2.2" fill="rgba(255,255,255,0.28)"/>
+  <line x1="142" y1="234.6" x2="520" y2="204.8" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
+  <circle cx="142" cy="234.6" r="2.2" fill="rgba(255,255,255,0.28)"/>
+  <circle cx="520" cy="204.8" r="2.2" fill="rgba(255,255,255,0.28)"/>
+  <line x1="142" y1="92" x2="520" y2="251" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
+  <circle cx="142" cy="92" r="2.2" fill="rgba(255,255,255,0.28)"/>
+  <circle cx="520" cy="251" r="2.2" fill="rgba(255,255,255,0.28)"/>
+  <line x1="142" y1="246.7" x2="520" y2="262.4" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
+  <circle cx="142" cy="246.7" r="2.2" fill="rgba(255,255,255,0.28)"/>
+  <circle cx="520" cy="262.4" r="2.2" fill="rgba(255,255,255,0.28)"/>
+  <text x="530" y="96" fill="#86efac" font-size="10">3–4 人局多全员存活</text>
+  <text x="530" y="191" fill="#8a8a92" font-size="10">5 人局 25–29 分才首出局</text>
 
-  <!-- Highlight 1: #31109 (14.0m / 840s -> 3.5m / 210s => y=99 -> y=260) -->
-  <line x1="144" y1="99" x2="540" y2="260" stroke="#f87171" stroke-width="2.8"/>
-  <circle cx="144" cy="99" r="4.5" fill="#f87171"/>
-  <circle cx="540" cy="260" r="5" fill="#f87171"/>
-  <text x="134" y="103" text-anchor="end" fill="#fca5a5" font-size="10.5" font-weight="600">14.0 分</text>
-  <text x="550" y="274" fill="#fca5a5" font-size="11" font-weight="650">#31109 新增暴毙 (3.5分/210s)</text>
+  <!-- Highlight 3: #31430 (8人4队 spacing=238: 2.8m -> 11.2m) -->
+  <line x1="142" y1="297.9" x2="520" y2="262.4" stroke="#e4e4e7" stroke-width="2.2"/>
+  <circle cx="142" cy="297.9" r="4" fill="#e4e4e7"/>
+  <circle cx="520" cy="262.4" r="4" fill="#e4e4e7"/>
+  <text x="530" y="266.4" fill="#e4e4e7" font-size="10.8" font-weight="600">#31430 改善 (2.8→11.2分)</text>
 
-  <!-- Highlight 2: #31068 (3.8m / 230s -> 4.0m / 240s => y=255 -> y=253) -->
-  <line x1="144" y1="255" x2="540" y2="253" stroke="#fbbf24" stroke-width="2.4" stroke-dasharray="6 3"/>
-  <circle cx="144" cy="255" r="4.5" fill="#fbbf24"/>
-  <circle cx="540" cy="253" r="4.5" fill="#fbbf24"/>
-  <text x="134" y="259" text-anchor="end" fill="#fbbf24" font-size="10.5">3.8 分</text>
-  <text x="550" y="252" fill="#fbbf24" font-size="11" font-weight="600">#31068 持续早退 (4.0分/240s)</text>
+  <!-- Highlight 2: #31068 (7人 spacing=259: 3.8m -> 4.0m) -->
+  <line x1="142" y1="293.6" x2="520" y2="292.9" stroke="#fbbf24" stroke-width="2.2" stroke-dasharray="6 3"/>
+  <circle cx="142" cy="293.6" r="4" fill="#fbbf24"/>
+  <circle cx="520" cy="292.9" r="4" fill="#fbbf24"/>
+  <text x="530" y="293.9" fill="#fbbf24" font-size="10.8" font-weight="600">#31068 持续 (3.8→4.0分 · 间距259)</text>
 
-  <!-- Highlight 3: #31430 (2.8m / 170s -> 11.2m / 670s => y=271 -> y=143) -->
-  <line x1="144" y1="271" x2="540" y2="143" stroke="#e4e4e7" stroke-width="2.4"/>
-  <circle cx="144" cy="271" r="4.5" fill="#e4e4e7"/>
-  <circle cx="540" cy="143" r="4.5" fill="#e4e4e7"/>
-  <text x="134" y="275" text-anchor="end" fill="#d4d4d8" font-size="10.5">2.8 分</text>
-  <text x="550" y="147" fill="#e4e4e7" font-size="11" font-weight="600">#31430 明显改善 (11.2分/670s)</text>
+  <!-- Highlight 1: #31109 (8人 spacing=254: 14.0m -> 3.5m) -->
+  <line x1="142" y1="250.3" x2="520" y2="295.1" stroke="#f87171" stroke-width="2.6"/>
+  <circle cx="142" cy="250.3" r="4" fill="#f87171"/>
+  <circle cx="520" cy="295.1" r="4.5" fill="#f87171"/>
+  <text x="530" y="306.1" fill="#fca5a5" font-size="10.8" font-weight="650">#31109 新增 (14.0→3.5分 · 间距254)</text>
 
-  <!-- Right Panel: Human Playtest Handoff Script -->
-  <rect x="752" y="16" width="378" height="342" rx="8" fill="#111115" stroke="rgba(255,255,255,0.22)" stroke-width="1.2"/>
-  <text x="774" y="44" fill="#ffffff" font-size="14" font-weight="650">真人试玩观察交接卡（以 #31109 为例）</text>
-  <text x="774" y="63" fill="#84848c" font-size="11">AI 只负责把 24 局缩成高危清单，不替设计师下体验结论</text>
-  <line x1="774" y1="76" x2="1108" y2="76" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  <!-- Right Panel: Human Playtest Handoff Card (Explicitly separating AI Dumbness vs Real Design Issues!) -->
+  <rect x="752" y="14" width="378" height="346" rx="8" fill="#111115" stroke="rgba(255,255,255,0.22)" stroke-width="1.2"/>
+  <text x="774" y="40" fill="#ffffff" font-size="13.8" font-weight="650">为什么 AI 会在 3.5 分钟出局？交给真人查清</text>
+  <text x="774" y="59" fill="#84848c" font-size="10.8">AI 只负责锁定高密高危局，绝不把电脑行为直接当成玩家体验</text>
+  <line x1="774" y1="72" x2="1108" y2="72" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
 
-  <text x="774" y="102" fill="#fca5a5" font-size="11.5" font-weight="600">① 锁定复现条件</text>
-  <text x="774" y="122" fill="#d4d4d8" font-size="11.6">种子 #31109 · 8 人混战 · 重点盯防开局第 3–4 分钟</text>
-  <text x="774" y="140" fill="#9a9aa2" font-size="11">首位淘汰从 14 分钟提前到 3.5 分钟，易手 105 → 125 次</text>
+  <text x="774" y="96" fill="#fca5a5" font-size="11.5" font-weight="600">① 锁定异常条件（整局仍打满 55 分钟）</text>
+  <text x="774" y="116" fill="#d4d4d8" font-size="11.4">种子 #31109（8人混战，出生距从 446 压至 254）</text>
+  <text x="774" y="134" fill="#9a9aa2" font-size="10.8">同样开局，改版后首位出局骤降至 3.5 分钟，必须人工复核</text>
 
-  <line x1="774" y1="158" x2="1108" y2="158" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <line x1="774" y1="150" x2="1108" y2="150" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
 
-  <text x="774" y="184" fill="#ffffff" font-size="11.5" font-weight="600">② 现场并列验证两条对照假设</text>
-  <rect x="774" y="196" width="334" height="36" rx="5" fill="#18181d" stroke="rgba(255,255,255,0.14)"/>
-  <text x="788" y="218" fill="#e4e4e7" font-size="11.4">假设 A：玩家首次战败后，没注意到回村疗伤入口</text>
-  <rect x="774" y="240" width="334" height="36" rx="5" fill="#18181d" stroke="rgba(255,255,255,0.14)"/>
-  <text x="788" y="262" fill="#e4e4e7" font-size="11.4">假设 B：看懂了疗伤入口，但行军路程太远赶不到</text>
+  <text x="774" y="174" fill="#ffffff" font-size="11.5" font-weight="600">② 真人试玩需证伪的三类归因</text>
+  <rect x="774" y="186" width="334" height="34" rx="5" fill="#18181d" stroke="rgba(255,255,255,0.14)"/>
+  <text x="786" y="207" fill="#e4e4e7" font-size="11">归因 A · AI 策略笨：电脑硬莽送人头，真人会主动避战</text>
+  <rect x="774" y="226" width="334" height="34" rx="5" fill="#18181d" stroke="rgba(255,255,255,0.14)"/>
+  <text x="786" y="247" fill="#e4e4e7" font-size="11">归因 B · 出生距过密：8 人局间距 254 导致开局无处可逃</text>
+  <rect x="774" y="266" width="334" height="34" rx="5" fill="#18181d" stroke="rgba(255,255,255,0.14)"/>
+  <text x="786" y="287" fill="#e4e4e7" font-size="11">归因 C · 引导盲区：首败后没看见回村疗伤入口或赶不到</text>
 
-  <rect x="774" y="294" width="334" height="48" rx="6" fill="#1a1012" stroke="rgba(248,113,113,0.38)"/>
-  <text x="788" y="314" fill="#fca5a5" font-size="11.4" font-weight="600">体验判断红线</text>
-  <text x="788" y="331" fill="#d4b4b8" font-size="10.8">严禁将电脑早退直接等同“玩家会弃坑”，归因由真人试玩定性</text>
+  <rect x="774" y="310" width="334" height="38" rx="6" fill="#1a1012" stroke="rgba(248,113,113,0.38)"/>
+  <text x="786" y="333" fill="#fca5a5" font-size="11" font-weight="600">红线：先排除 AI 行为偏差，再决定是否调地图间距或引导</text>
 </svg>
         </div>
         <div class="col-2-notes">
