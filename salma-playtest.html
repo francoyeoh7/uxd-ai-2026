@@ -475,7 +475,7 @@
           <div>
             <div class="cover-label">新锐 AI 创意大赛 · 赛道二 提效</div>
             <h1 class="cover-h1">AI 战役对局模拟<br>与真人试玩筛选</h1>
-            <p class="cover-p">针对 40–60 分钟多人策略沙盒难以高频组织真人满局测试的痛点，用同开局成对 AI 推演提前筛出高风险异常局，精准排定真人试玩优先级。</p>
+            <p class="cover-p">针对 40–60 分钟多人策略沙盒难以高频组织真人满局测试的痛点，封装脱离游戏客户端的成对分析 Skill（<code style="font-family:var(--font-mono);font-size:13.5px;color:#e4e4e7;">sal-playtest-pairs</code>），喂入两版 AI 推演日志即可自动筛出下一轮必测高危场次。</p>
             <div class="cover-author">杨弈</div>
           </div>
           <div class="cover-video-wrap">
@@ -785,8 +785,8 @@
     <div class="slide-shell">
       <section class="slide">
         <div>
-          <div class="sec-kicker">效果与复用价值</div>
-          <h2 class="s-title">把有限的真人试玩资源集中在最高风险场景，可复用于各类长局策略产品</h2>
+          <div class="sec-kicker">效果与 Skill 复用价值</div>
+          <h2 class="s-title">封装为脱离客户端的通用筛选 Skill，各类长局策略产品改版即跑即筛</h2>
         </div>
         <div class="col-3">
           <div>
@@ -794,12 +794,12 @@
             <p>改版后先跑同种子 AI 对照，几分钟锁定新增风险局与持续障碍局，不再把宝贵真人时间消耗在平淡常规局上。</p>
           </div>
           <div>
-            <h3>让调参讨论有据可依</h3>
-            <p>自动输出可视化报告、对局明细与未配对原因说明，帮助策划与交互设计师围绕同一批客观样本做取舍。</p>
+            <h3>一行命令多窗口复验</h3>
+            <p>已封装为独立 Skill（<code style="font-family:var(--font-mono);font-size:12px;color:#e4e4e7;">sal-playtest-pairs</code>），支持按项目节奏自定义窗口步长与样本数，自动输出筛场清单与观察假设。</p>
           </div>
           <div>
-            <h3>沉淀通用筛选工具</h3>
-            <p>已封装为不依赖游戏客户端的独立分析技能，只要提供两版 JSON 或日志对局记录，即可复用于 SLG、战棋与多人竞技体验验收。</p>
+            <h3>脱离引擎跨品类复用</h3>
+            <p>不依赖特定游戏客户端，只要提供改版前后两批 JSON 或日志对局记录，即可直接复用于 SLG、战棋与多人竞技体验验收。</p>
           </div>
         </div>
         <div class="two-col" style="gap:24px;flex:1;">
